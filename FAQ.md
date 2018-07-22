@@ -14,15 +14,18 @@ A: popoway.me will always remain free and ad-free, at least for personal use. If
 # Security and Privacy
 
 Q: Does it send my data anywhere?  
-A: 
+A: Yes it does! However it only sends analytical information relating to your browsing experience towards popowayCloud Analytics and Google Analytics services in order for the better improvement of the app. Read the Privacy & Cookie Policy [here](https://blog.popoway.cloud/privacy-cookie-policy/).
 
 Q: I've found a security vulnerability.  
-A: Please contact the author.
+A: Please [contact the author](mailto:popoway@popoway.cloud). PGP key available [here](http://go.popoway.cloud/sconkb).
+
+Q: I encountered a server error.  
+A: Please contact the author using [this email address](mailto:support@popoway.cloud).
 
 # Update
 
 Q: How do I get this app up-to-date?  
-A: 
+A: No action is required as the app update itself automatically. However if it is not able to fetch updates for some reason then you’ll need to add parameter `--force-update` or `?force-update=1`, depending on your platform. 
 
 Q: Are updates secure?  
 A: Yes, updates are delivered only via HTTPS and checked for a valid signature before unpacking.
@@ -31,6 +34,9 @@ A: Yes, updates are delivered only via HTTPS and checked for a valid signature b
 
 Q: Which server should I use?  
 A: Any static server (nginx, apache, IIS, ...). The app consists of only a single HTML file, along with some supportive CSS and JS. Here you will find some useful tips about self-hosting.
+
+Q: License?  
+A: We use MIT 
 
 # Features
 
