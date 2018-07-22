@@ -3,8 +3,11 @@
 Q: Yet another personal website? Why? What is the motivation?  
 A: Because there's no cross-platform app with good UX and no browser version.
 
-Q: What is the geography of popoway.me?
+Q: What is the geography of popoway.me?  
 A: popoway.me is primarily made in New York, United States, with a few hotfixes in China. The source code is hosted in the U.S. on GitHub servers. Main server for beta and stable version is located in Newark, NJ. Content is delivered through CloudFlare, Amazon, and Incapsula CDNs. Domain names are registered in the U.S. Snapshots for master branch is available using Heroku services (US-east).
+
+Q: Are there plans to commercialize popoway.me?  
+A: popoway.me will always remain free and ad-free, at least for personal use. If you're asked to pay for “full version” or “ad removal”, most probably it's a scam. The only official app is https://popoway.me and source code can be downloaded from GitHub releases at https://github.com/popoway/popoway-me/releases.
 
 # Compatibility
 
