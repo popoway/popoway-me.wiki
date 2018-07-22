@@ -11,6 +11,9 @@ A: popoway.me will always remain free and ad-free, at least for personal use. If
 
 # Compatibility
 
+Q: What are some supported platforms?   
+A: Check the list here: https://github.com/popoway/popoway-me/wiki/Supported-Platforms
+
 # Security and Privacy
 
 Q: Does it send my data anywhere?  
