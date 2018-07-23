@@ -8,6 +8,8 @@ Web – last stable version of browsers:
 
 IE was abandoned by Microsoft, we don't support it anymore.
 
+JavaScript is not required for basic browsing, but in order to use certain features such as i18n, pop-up menu, and async loading, you need to have it enabled.
+
 Desktop:
 
 * Windows 7
