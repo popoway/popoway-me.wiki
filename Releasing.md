@@ -1,16 +1,37 @@
-How to build and publish new popoway-me release.
+How to build and publish new popoway-me release. (tentative)
 
 ### Prerequisites
+1. update version date in `release-notes.md`  
+2. merge release branch into master
 
 ### Build
+1. make sure you're on `master`
+2. install node modules: `npm i`
+3. build the project: `grunt build`
+4. test the web build, check version in lower-left corner
+5. make sure that `dist/manifest.appcache` contains version `X.Y.x` and the release date
+6. [draft a new release](https://github.com/popoway/popoway-me/releases/new) as `popoway-me vX.Y.x`
+7. paste release notes there, strip trailing spaces in them, to prevent extra newlines
+8. save the draft
+9. add a signed git tag `vX.Y.x`
 
 ### Publish
+⚠️ __you cannot abort the release after any of steps below__
 
-### Final Check
+#### Master Snapshots
+1. After each commit, changes will be automatically deployed on [herokuapp](https://popoway-me.herokuapp.com/me.main.html)
 
-### Major Releases
+#### Beta Releases
+1. push `gh-pages`
+2. the new Beta becomes available [online](https://beta.popoway.me/me.main.html) and for auto-update
+3. publish the release with tag `vX.Y.x`, and check _pre-release_ option
+4. users can download this release
 
-Synchronize major changes in popowayCloud:
+#### Major Releases
+1. push `release`
+3. publish the release with tag `vX.Y.x`
+4. users can download this release
+5. Synchronize major changes in popowayCloud:
 ```
 $ wget https://github.com/popoway/popoway-me/archive/vX.Y.x.zip
 $ unzip vX.Y.x.zip
@@ -22,3 +43,15 @@ $ ls -l current-stable
 lrwxrwxrwx 1 nginx nginx 5 Jul 24 07:29 current-stable -> X.Y.x
 $ touch -t YYMMDDhhmm X.Y.x // in case modification date is corrupted
 ```
+6. go to [Cloudflare Dashboard](https://dash.cloudflare.com/acb3cb10c5da09ce597db094d0172dfa/popoway.me/caching) and purge cache
+7. at this point, this release becomes available online and for auto-update
+
+### Final Check
+1. go to [popoway.me](https://popoway.me/me.main.min.html) or [beta.popoway.me](https://beta.popoway.me/me.main.html), wait for updater, refresh the page and check app version
+2. update desktop apps and check versions
+
+### After release
+1. merge `release` into `master`
+2. close all fixed [issues](https://github.com/popoway/popoway-me/issues) for this milestone
+3. reset package flag to `develop`
+4. for Major Releases only: delete the release from [TODO](https://github.com/popoway/popoway-me/wiki/TODO)
