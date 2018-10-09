@@ -1,9 +1,9 @@
 # 2.0
-* [ ] redesign dir structures
+* [x] redesign dir structures
 * components:
-  * [ ] grunt
+  * [x] grunt
   * [ ] service worker
-  * [ ] grunt-githash
+  * [x] grunt-gitinfo
   * [ ] deprecate nojs
   * [ ] handlebars.js
 * [x] add wiki instructions & todo redirect
