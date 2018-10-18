@@ -12,5 +12,7 @@
 * [ ] clear cache of assets when updated
 * [ ] redesign page
 * [ ] new wechat qr assets
+* [ ] doodle 
+* [ ] link to resume
 
 _Hint: This TODO page is subject to change, and without any guarantee._
