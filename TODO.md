@@ -11,8 +11,10 @@
 * [ ] release-note.md
 * [ ] clear cache of assets when updated
 * [ ] redesign page
+  * [ ] doodle 
+  * [ ] link to resume
+  * [ ] "where" expand and collapse
 * [ ] new wechat qr assets
-* [ ] doodle 
-* [ ] link to resume
 
-_Hint: This TODO page is subject to change, and without any guarantee._
+
+_Disclaimer: This TODO page is subject to change, and without any guarantee or commitment._
