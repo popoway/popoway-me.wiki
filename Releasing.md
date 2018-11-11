@@ -7,8 +7,8 @@ How to build and publish new popoway-me release. (tentative)
 ### Build
 1. make sure you're on `master`
 2. install node modules: `npm i`
-3. build the project: `grunt build`
-4. test the web build, check version in lower-left corner
+3. build the project: `grunt dev`, `grunt beta`, or `grunt dist`, depending on the branch you would like to build
+4. test the web build, and check version in lower-left corner
 5. make sure that `dist/manifest.appcache` contains version `X.Y.x` and the release date
 6. [draft a new release](https://github.com/popoway/popoway-me/releases/new) as `popoway-me vX.Y.x`
 7. paste release notes there, strip trailing spaces in them, to prevent extra newlines
