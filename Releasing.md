@@ -16,10 +16,11 @@ How to build and publish new popoway-me release. (tentative)
 9. add a signed git tag `vX.Y.x`
 
 ### Publish
-⚠️ __you cannot abort the release after any of steps below__
+⚠️ __you cannot abort the _beta_ or _major_ release after any of steps below__
 
-#### Master Snapshots
-1. After each commit, changes will be automatically deployed on [herokuapp](https://popoway-me.herokuapp.com/me.main.html)
+#### Master Snapshots (debug)
+1. run `npm start`
+2. open `http://localhost:3000`
 
 #### Beta Releases
 1. push `gh-pages`
