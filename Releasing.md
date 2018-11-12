@@ -48,7 +48,7 @@ $ touch -t YYMMDDhhmm X.Y.x // in case modification date is corrupted
 7. at this point, this release becomes available online and for auto-update
 
 ### Final Check
-1. go to [popoway.me](https://popoway.me/me.main.min.html) or [beta.popoway.me](https://beta.popoway.me/me.main.html), wait for updater, refresh the page and check app version
+1. go to [popoway.me](https://popoway.me/) or [beta.popoway.me](https://beta.popoway.me/), wait for updater, refresh the page and check app version
 2. update desktop apps and check versions
 
 ### After release
