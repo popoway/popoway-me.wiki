@@ -12,7 +12,7 @@
   * [x] Travis CI
   * [x] Heroku integration 
 * [x] add wiki instructions & todo redirect
-* [ ] [paypal](https://www.paypal.me/popoway/1), [soundcloud](https://soundcloud.com/popoway), [youtube](https://www.youtube.com/channel/UCBMac-ovNUq4P0gP-9YDa9Q?view_as=subscriber), [applemusic](https://itunes.apple.com/profile/popoway)
+* [ ] [paypal](https://www.paypal.me/popoway/1), [soundcloud](https://soundcloud.com/popoway), [youtube](https://www.youtube.com/channel/UCBMac-ovNUq4P0gP-9Y9Da9Q?view_as=subscriber), [applemusic](https://itunes.apple.com/profile/popoway), [devpost](https://devpost.com/popoway), [googlemaps](https://www.google.com/maps/contrib/115663004418734346603)
 * [x] release-note.md
 * [ ] redesign page
   * [ ] doodle 
