@@ -16,7 +16,7 @@
 * [x] release-note.md
 * [ ] redesign page
   * [ ] doodle 
-  * [ ] link to resume
+  * [ ] link to [resume](https://go.popoway.cloud/resume) 
   * [ ] "where" expand and collapse
 * [ ] new wechat qr assets
 
