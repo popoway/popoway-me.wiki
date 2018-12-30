@@ -1,7 +1,7 @@
 # General
 
 Q: Yet another personal website? Why? What is the motivation?  
-A: Because there's no cross-platform app with good UX and no browser 
+A: Because there's no cross-platform app with good UX and maximum browser (client) compatibility. Also a dynamic service can be heavy, and static content generators are not _quite_ handy. 
 
 Q: What is the geography of popoway.me?  
 A: popoway.me is primarily made in New York, United States, with a few hotfixes in China, Canada, Russia, Switzerland, and United Kingdom. The source code is hosted in the U.S. on GitHub servers. Main server for beta and stable version is located in Newark, NJ. Content is delivered through CloudFlare, Amazon, and Incapsula CDNs. Domain names are registered in the U.S. Snapshots for master branch is available using Heroku services (US-east).
