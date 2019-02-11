@@ -7,5 +7,6 @@ This app is built with these awesome tools:
 ### Styles
 
 ### Graphics
-
 [fontawesome](https://fortawesome.github.io/Font-Awesome/), the iconic font and CSS toolkit
+
+For open source compartments hosted on popowayCloud, visit https://go.popoway.cloud/credits/ 
