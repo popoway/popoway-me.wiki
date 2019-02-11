@@ -18,7 +18,7 @@
   * [ ] doodle 
   * [ ] link to [resume](https://go.popoway.cloud/resume) 
   * [ ] "where" expand and collapse
+  * [ ] footer
 * [ ] new wechat qr assets
-
 
 _Disclaimer: This TODO page is subject to change, and without any guarantee or commitment._
