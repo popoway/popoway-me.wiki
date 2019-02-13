@@ -1,4 +1,4 @@
-# General
+## General
 
 Q: Yet another personal website? Why? What is the motivation?  
 A: Because there's no cross-platform app with good UX and maximum browser (client) compatibility. Also a dynamic service can be heavy, and static content generators are not _quite_ handy. 
@@ -9,12 +9,12 @@ A: popoway.me is primarily made in New York, United States, with a few hotfixes 
 Q: Are there plans to commercialize popoway.me?  
 A: popoway.me will always remain free and ad-free, at least for personal use. If you're asked to pay for “full version” or “ad removal”, most probably it's a scam. The only official app is https://popoway.me and source code can be downloaded from [GitHub releases](https://github.com/popoway/popoway-me/releases).
 
-# Compatibility
+## Compatibility
 
 Q: What are some supported platforms?   
 A: Check the list [here](https://github.com/popoway/popoway-me/wiki/Supported-Platforms).
 
-# Security and Privacy
+## Security and Privacy
 
 Q: Does it send my data anywhere?  
 A: Yes it does! However it only sends analytical information relating to your browsing experience towards _popowayCloud Analytics_ and _Google Analytics_ services in order for the better improvement of the app. Read the Privacy & Cookie Policy [here](https://blog.popoway.cloud/privacy-cookie-policy/).
@@ -25,7 +25,7 @@ A: Please [contact the author](mailto:popoway@popoway.cloud). PGP key available 
 Q: I encountered a server error.  
 A: Please contact the author using [this email address](mailto:support@popoway.cloud).
 
-# Update
+## Update
 
 Q: How do I get this app up-to-date?  
 A: No action is required as the app update itself automatically. However if it is not able to fetch updates for some reason then you’ll need to add parameter `--force-update` or `?force-update=1`, depending on your platform. 
@@ -33,7 +33,7 @@ A: No action is required as the app update itself automatically. However if it i
 Q: Are updates secure?  
 A: Yes, updates are delivered only via HTTPS and checked for a valid signature before unpacking.
 
-# Self-hosting
+## Self-hosting
 
 Q: Which server should I use?  
 A: Any static server (nginx, apache, IIS, ...). The app consists of only a single HTML file, along with some supportive CSS and JS. Here you will find some useful tips about self-hosting.
@@ -41,7 +41,7 @@ A: Any static server (nginx, apache, IIS, ...). The app consists of only a singl
 Q: Can I make any modifications to the source code?   
 A: Of course yes! We use [MIT License](https://github.com/popoway/popoway-me/blob/master/LICENSE).
 
-# Features
+## Features
 
 Q: When will my issue be fixed?  
 A: Please check the Milestone field for this issue. Possible values:  
