@@ -29,7 +29,8 @@ How to build and publish new popoway-me release. (tentative)
 4. users can download this release
 
 #### Major Releases
-1. push `release`
+1. update [release-notes.md](https://github.com/popoway/popoway-me/blob/master/release-notes.md)
+2. push `release`
 3. publish the release with tag `vX.Y.x`
 4. users can download this release
 5. Synchronize major changes in popowayCloud:
