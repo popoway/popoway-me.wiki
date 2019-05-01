@@ -1,0 +1,1 @@
+[<img src="https://raw.githubusercontent.com/popoway/popoway-me/master/img/paypal-donate.png" alt="Donate with PayPal" width="100">](https://www.paypal.me/popoway)
