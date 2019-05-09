@@ -2,13 +2,13 @@
 * [ ] link to shopify
 * [ ] service worker
 * [ ] clear cache of assets when updated
+* [ ] handlebars.js
 
 # 2.0
 * [x] redesign dir structures
 * components:
   * [x] grunt
   * [x] grunt-gitinfo
-  * [ ] handlebars.js
   * [x] Travis CI
   * [x] Heroku integration 
   * [ ] animate.css
