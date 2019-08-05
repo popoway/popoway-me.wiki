@@ -4,7 +4,7 @@ Q: Yet another personal website? Why? What is the motivation?
 A: Because there's no cross-platform app with good UX and maximum browser (client) compatibility. Also a dynamic service can be heavy, and static content generators are not _quite_ handy. 
 
 Q: What is the geography of popoway.me?  
-A: popoway.me is primarily made in New York, United States, with a few hotfixes in China, Canada, Russia, Switzerland, and United Kingdom. The source code is hosted in the U.S. on GitHub servers. Main server for beta and stable version is located in Newark, NJ. Content is delivered through CloudFlare, Amazon, and Incapsula CDNs. Domain names are registered in the U.S. Snapshots for master branch is available using Heroku services (US-east).
+A: popoway.me is primarily made in Queens, New York, United States, with a few hotfixes in China, Canada, Russia, Switzerland, and United Kingdom. The source code is hosted in the U.S. on GitHub servers. Main server for beta and stable version is located in Newark, NJ. Content is delivered through CloudFlare, Amazon, and Incapsula CDNs. Domain names are registered in the U.S. Snapshots for master branch is available using Heroku services (US-east).
 
 Q: Are there plans to commercialize popoway.me?  
 A: popoway.me will always remain free and ad-free, at least for personal use. If you're asked to pay for “full version” or “ad removal”, most probably it's a scam. The only official app is https://popoway.me and source code can be downloaded from [GitHub releases](https://github.com/popoway/popoway-me/releases).
@@ -17,7 +17,7 @@ A: Check the list [here](https://github.com/popoway/popoway-me/wiki/Supported-Pl
 ## Security and Privacy
 
 Q: Does it send my data anywhere?  
-A: Yes it does! However it only sends analytical information relating to your browsing experience towards _popowayCloud Analytics_ and _Google Analytics_ services in order for the better improvement of the app. Read the Privacy & Cookie Policy [here](https://blog.popoway.cloud/privacy-cookie-policy/).
+A: Yes it does! However it only sends analytical information relating to your browsing experience towards _popowayCloud Analytics_ and _Google Analytics_ services in order for the better improvement of the app. Read the Privacy & Cookie Policy [here](https://blog.popoway.cloud/privacy-cookie-policy/). Use browser extensions to block them if it's a concern for you.
 
 Q: I've found a security vulnerability.  
 A: Please [contact the author](mailto:popoway@popoway.cloud). PGP key available [here](http://go.popoway.cloud/sconkb).
@@ -36,10 +36,10 @@ A: Yes, updates are delivered only via HTTPS and checked for a valid signature b
 ## Self-hosting
 
 Q: Which server should I use?  
-A: Any static server (nginx, apache, IIS, ...). The app consists of only a single HTML file, along with some supportive CSS and JS. Here you will find some useful tips about self-hosting.
+A: Any static server (nginx, apache, IIS, ...). The app consists of only a few HTML files, along with some supportive assets. Here you will find some useful tips about self-hosting.
 
 Q: Can I make any modifications to the source code?   
-A: Of course yes! We use [MIT License](https://github.com/popoway/popoway-me/blob/master/LICENSE).
+A: Of course yes! popoway-me uses [MIT License](https://github.com/popoway/popoway-me/blob/master/LICENSE).
 
 ## Features
 
